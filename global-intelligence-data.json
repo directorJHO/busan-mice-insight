@@ -1,0 +1,781 @@
+{
+  "asOf": "2026-12-31",
+  "title": "BUSAN MICE INSIGHT / DATA DESK",
+  "sources": {
+    "01": {
+      "label": "Busan: Dec 4 tourism update",
+      "url": "https://www.busan.go.kr/nbtnewsBU/1766189"
+    },
+    "02": {
+      "label": "KOTRA: Dec 7 investment news",
+      "url": "https://ombudsman.kotra.or.kr/bsn-kr/bbs/i-1128/detail.do?ntt_sn=491813"
+    },
+    "03": {
+      "label": "Herald Business: Dec 4 report",
+      "url": "https://mbiz.heraldcorp.com/article/10959136"
+    },
+    "04": {
+      "label": "Sourcing Fair exhibitor guide",
+      "url": "https://smesbo.kr/file/SSF2026_Exhibitors_Manualv2.pdf#page=3"
+    },
+    "05": {
+      "label": "Busan International Children’s Book Fair",
+      "url": "https://bicbf.or.kr/62/16"
+    },
+    "06": {
+      "label": "Reading News: post-event report",
+      "url": "https://www.readingnews.kr/news/articleView.html?idxno=21843"
+    },
+    "07": {
+      "label": "MOFA: Arctic Partnership Week",
+      "url": "https://www.mofa.go.kr/www/brd/m_4080/view.do?page=1&pitem=102026&seq=377862"
+    },
+    "08": {
+      "label": "BTMA MICE Festival",
+      "url": "https://www.btma.or.kr/default/news/news01.php?com_board_basic=read_form&com_board_id=1&com_board_idx=134&sub=01"
+    },
+    "09": {
+      "label": "Yonhap: MICE Festival report",
+      "url": "https://www.yna.co.kr/view/AKR20261215104800051"
+    },
+    "10": {
+      "label": "Handmade Fair overview",
+      "url": "https://handmadefair.co.kr/about_the_exhibition"
+    },
+    "11": {
+      "label": "Handmade Fair closing notice",
+      "url": "https://handmadefair.co.kr/article/2026_busan_handmade_fair_winter_secretariat_closure_notice?list=%2F"
+    },
+    "12": {
+      "label": "Busan International Wine & Spirits Expo",
+      "url": "https://busan.siwse.com/page/11"
+    },
+    "13": {
+      "label": "Newsis: Christmas Village results",
+      "url": "https://www.newsis.com/view/NISX20261230_0003929515"
+    },
+    "14": {
+      "label": "Kookje Daily: festival results",
+      "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0500&key=20261230.22013009754"
+    },
+    "15": {
+      "label": "Visit Busan events calendar",
+      "url": "https://www.visitbusan.net/schedule/list.do?boardId=BBS_0000009"
+    },
+    "16": {
+      "label": "Busan 2030 Tourism Vision",
+      "url": "https://www.busan.go.kr/nbtnewsBU/1767548"
+    },
+    "17": {
+      "label": "Busan Dec 14 event record",
+      "url": "https://www.busan.go.kr/mayor/photo/1767688"
+    },
+    "18": {
+      "label": "Busan Council budget committee minutes",
+      "url": "https://council.busan.go.kr/assem/user/assem/minute/printReview.busan?minuteSid=27327"
+    },
+    "19": {
+      "label": "Yonhap: Dec 10 budget adoption",
+      "url": "https://www.yna.co.kr/view/AKR20261210098400051"
+    },
+    "20": {
+      "label": "Busan G20 civic committee launch",
+      "url": "https://www.busan.go.kr/nbtnewsBU/1768142"
+    },
+    "21": {
+      "label": "Busan Dec 18 event record",
+      "url": "https://www.busan.go.kr/mayor/photo/1768226"
+    },
+    "22": {
+      "label": "G20 administrative task force",
+      "url": "https://www.busan.go.kr/nbtnewsBU/1766190"
+    },
+    "23": {
+      "label": "BPA overnight cruise report",
+      "url": "https://busanpa.com/board/view.bpa?boardId=BBS_0000031&dataSid=36872&menuCd=DOM_000000105002001000"
+    },
+    "24": {
+      "label": "News1: Dec 26 port results",
+      "url": "https://www.news1.kr/local/busan-gyeongnam/6399018"
+    },
+    "25": {
+      "label": "Visit Busan Polar Bear Festival",
+      "url": "https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6534&menuCd=DOM_000000204012000000"
+    },
+    "26": {
+      "label": "DSK 2027 official website",
+      "url": "https://eng.droneshowkorea.com/"
+    },
+    "27": {
+      "label": "BUTECH 2027 official website",
+      "url": "https://butech.or.kr/introduce/01.php"
+    },
+    "28": {
+      "label": "KORMARINE 2027 official website",
+      "url": "https://www.kormarine.com/ko-kr/about/show-info.html"
+    },
+    "29": {
+      "label": "Busan tourism statistics portal",
+      "url": "https://www.busan.go.kr/depart/busan-tour"
+    },
+    "30": {
+      "label": "City Council initial budget hearing",
+      "url": "https://council.busan.go.kr/assem/user/assem/minute/preView.busan?command=update&minuteSid=27304"
+    },
+    "31": {
+      "label": "Dec 10 plenary minutes",
+      "url": "https://council.busan.go.kr/assem/user/assem/minute/preView.busan?command=update&minuteSid=27326"
+    },
+    "32": {
+      "label": "MCST Dec 31 dome announcement",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796206"
+    },
+    "33": {
+      "label": "Newsis: Dec 31 city briefing",
+      "url": "https://www.newsis.com/view/NISX20261231_0003931009"
+    },
+    "34": {
+      "label": "Busan: Jan–Aug visitor data",
+      "url": "https://www.busan.go.kr/nbtnewsBU/1758400"
+    },
+    "35": {
+      "label": "Busan: Jan–Sep visitor data",
+      "url": "https://www.busan.go.kr/nbtnewsBU/1762631"
+    },
+    "36": {
+      "label": "Busan city newspaper: Jan–Jul data",
+      "url": "https://www.busan.go.kr/news/totalnews01/view?dataNo=73349"
+    },
+    "37": {
+      "label": "Yonhap: Oct 8 report",
+      "url": "https://www.yna.co.kr/view/AKR20261008020700051"
+    },
+    "38": {
+      "label": "ICCA GlobeWatch 2025 abstract",
+      "url": "https://www.iccaworld.org/resources/public-abstract-released-for-globewatch-country-and-city-rankings-2025/"
+    },
+    "39": {
+      "label": "Busan: July 2 meeting rankings",
+      "url": "https://www.busan.go.kr/eng/bsnews01/1738228"
+    },
+    "40": {
+      "label": "Vienna Convention Bureau: 2025 rankings",
+      "url": "https://meeting.vienna.info/en/current/news-en/congress-ranking-2025-1st-place-at-uia-and-4th-place-at-icca-1130460"
+    },
+    "41": {
+      "label": "Singapore MICE support guide",
+      "url": "https://www.visitsingapore.com/content/dam/mice/resources/useful-guides/MICE-Assistance-Schemes-Infographic-2024.pdf"
+    },
+    "42": {
+      "label": "Seoul Convention Bureau: PLUS SEOUL",
+      "url": "https://www.miceseoul.com/kor/main/contents.do?menuNo=800058"
+    },
+    "43": {
+      "label": "BTO 2026 convention support",
+      "url": "https://www.busanmice.or.kr/portal/sprtBiz/info/view.do?idx=946&mid=0208000000"
+    },
+    "44": {
+      "label": "BTO Busan Support+",
+      "url": "https://www.busanmice.or.kr/portal/contents.do?mid=0213000000"
+    },
+    "45": {
+      "label": "BUTECH exhibitor terms",
+      "url": "https://butech.or.kr/apply/01.php"
+    },
+    "46": {
+      "label": "Book & Contents Fair Dec 2 notice",
+      "url": "https://bookncon.co.kr/article/FZP4X2ET?list=/notice"
+    },
+    "47": {
+      "label": "Korea.net: tourism bus 777",
+      "url": "https://www.korean-culture.org/koreanet/view.do?cateCode=&page=1&pageSize=10&photoPageSize=6&searchCondition=1&searchText=&searchType=null&seq=1056468&totalCount=0"
+    },
+    "48": {
+      "label": "Busan: Dadae marine leisure bid",
+      "url": "https://www.busan.go.kr/nbtnewsBU/1766188"
+    },
+    "49": {
+      "label": "Busan: Jan–Jul visitor data",
+      "url": "https://www.busan.go.kr/nbtnewsBU/1752737"
+    },
+    "50": {
+      "label": "Dubai DET 2025 results",
+      "url": "https://www.dubaidet.gov.ae/en/newsroom/press-releases/dubais-tourism-industry-achieves-third-successive-record-breaking-year"
+    },
+    "51": {
+      "label": "TCVB conference services",
+      "url": "https://businesseventstokyo.org/plan_your_event/conferences/"
+    },
+    "53": {
+      "label": "Dubai Media Office: IMEX results",
+      "url": "https://www.mediaoffice.ae/en/news/2026/may/21-05/dubai-business-events"
+    },
+    "54": {
+      "label": "TCVB convention programmes",
+      "url": "https://www.tcvb.or.jp/en/project/convention/"
+    },
+    "55": {
+      "label": "Busan Oct 2026 tourism statistics",
+      "url": "https://www.busan.go.kr/depart/busan-tour"
+    },
+    "56": {
+      "label": "Christmas Village ticket notice",
+      "url": "https://m.ticket.yes24.com/Notice/18701?order=1"
+    },
+    "57": {
+      "label": "Christmas Village event website",
+      "url": "https://www.marketchango.com/CHRISTMAS_VILLAGE_BUSAN_2026"
+    },
+    "58": {
+      "label": "Busan G20 launch video",
+      "url": "https://www.busan.go.kr/mayor/video/1768217"
+    },
+    "59": {
+      "label": "KTO Christmas Village guide",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=217216"
+    },
+    "60": {
+      "label": "Edaily: Busan ICCA 50 meetings",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01843366645450888"
+    },
+    "61": {
+      "label": "Haps Korea: Busan ICCA 50 meetings",
+      "url": "https://www.hapskorea.com/busan-breaks-into-global-top-50-for-international-meetings/"
+    }
+  },
+  "monthly": [
+    {
+      "m": 7,
+      "period": "2026.01~07",
+      "visitors": 2927674,
+      "visitorGrowth": 46.1,
+      "monthlyVisitors": 507045,
+      "monthlyMethod": "City newspaper: monthly release",
+      "visitorSources": [
+        "49",
+        "36"
+      ],
+      "visitorIndex": 146.1,
+      "notice": "Busan City published figures · City newspaper: monthly release"
+    },
+    {
+      "m": 8,
+      "period": "2026.01~08",
+      "visitors": 3434620,
+      "visitorGrowth": 45.9,
+      "monthlyVisitors": 506946,
+      "monthlyMethod": "Difference between cumulative totals",
+      "visitorSources": [
+        "34",
+        "37"
+      ],
+      "visitorIndex": 145.9,
+      "notice": "Busan City published figures · Difference between cumulative totals"
+    },
+    {
+      "m": 9,
+      "period": "2026.01~09",
+      "visitors": 3934876,
+      "visitorGrowth": 47.0,
+      "monthlyVisitors": 500256,
+      "monthlyMethod": "Difference between cumulative totals",
+      "visitorSources": [
+        "35"
+      ],
+      "visitorIndex": 147.0,
+      "notice": "Busan City published figures · Difference between cumulative totals"
+    },
+    {
+      "m": 10,
+      "period": "2026.01~10",
+      "visitors": 4441778,
+      "visitorGrowth": 47.1,
+      "monthlyVisitors": 506902,
+      "monthlyMethod": "Cumulative difference cross-checked with monthly release",
+      "visitorSources": [
+        "01",
+        "02",
+        "03",
+        "29"
+      ],
+      "visitorIndex": 147.1,
+      "notice": "Busan City published figures · Cumulative difference cross-checked with monthly release"
+    }
+  ],
+  "events": [
+    {
+      "title": "Busan International Children’s Book Fair",
+      "start": "2026-12-03",
+      "end": "2026-12-06",
+      "category": "Exhibition",
+      "venue": "BEXCO Hall 2",
+      "status": "Post-event reporting confirmed",
+      "refs": [
+        "05",
+        "06"
+      ]
+    },
+    {
+      "title": "Busan MICE Festival",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "category": "Meeting",
+      "venue": "BEXCO",
+      "status": "Post-event reporting confirmed",
+      "refs": [
+        "08",
+        "09"
+      ]
+    },
+    {
+      "title": "Busan Handmade Fair Winter",
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "category": "Exhibition",
+      "venue": "BEXCO",
+      "status": "Closing notice confirmed",
+      "refs": [
+        "10",
+        "11"
+      ]
+    },
+    {
+      "title": "Launch of Busan civic committee for 2028 G20 bid",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "category": "Meeting",
+      "venue": "BEXCO",
+      "status": "Official video record",
+      "refs": [
+        "58"
+      ]
+    },
+    {
+      "title": "Haeundae Polar Bear Festival",
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "category": "Festival",
+      "venue": "Haeundae Beach",
+      "status": "Scheduled",
+      "refs": [
+        "25"
+      ]
+    },
+    {
+      "title": "DSK 2027",
+      "start": "2027-02-24",
+      "end": "2027-02-26",
+      "category": "Exhibition",
+      "venue": "BEXCO",
+      "status": "Scheduled",
+      "refs": [
+        "26"
+      ]
+    },
+    {
+      "title": "BUTECH 2027",
+      "start": "2027-05-18",
+      "end": "2027-05-21",
+      "category": "Exhibition",
+      "venue": "BEXCO",
+      "status": "Scheduled · exhibitor guide",
+      "refs": [
+        "27",
+        "45"
+      ]
+    },
+    {
+      "title": "4th Book & Contents Fair",
+      "start": "2027-08-20",
+      "end": "2027-08-22",
+      "category": "Exhibition",
+      "venue": "BEXCO Exhibition Center 2",
+      "status": "Scheduled · exhibitor guide",
+      "refs": [
+        "46"
+      ]
+    },
+    {
+      "title": "KORMARINE 2027",
+      "start": "2027-10-19",
+      "end": "2027-10-22",
+      "category": "Exhibition",
+      "venue": "BEXCO",
+      "status": "Scheduled",
+      "refs": [
+        "28"
+      ]
+    }
+  ],
+  "global": [
+    {
+      "city": "Singapore",
+      "region": "ASIA",
+      "metric": "ICCA world rank 5 · 156 meetings",
+      "metricType": "2025 association meetings held",
+      "summary": "BEiS and MICE support cover event content, services, local partners and social experiences.",
+      "lesson": "Build packages linking venues, local suppliers and experiences.",
+      "image": "suntecvenue",
+      "refs": [
+        "40",
+        "41"
+      ]
+    },
+    {
+      "city": "Seoul",
+      "region": "KOREA",
+      "metric": "ICCA world rank 9 · 121 meetings",
+      "metricType": "2025 association meetings held",
+      "summary": "PLUS SEOUL combines bid, promotion and delivery support with consulting, inspections and tours.",
+      "lesson": "Track bid, promotion and delivery as separate conversion stages.",
+      "image": "coexcafe",
+      "refs": [
+        "40",
+        "42"
+      ]
+    },
+    {
+      "city": "Tokyo",
+      "region": "ASIA",
+      "metric": "ICCA world rank 10 · 119 meetings",
+      "metricType": "2025 association meetings held",
+      "summary": "TCVB offers conditional support, venue discovery, inspections, PCO/DMC connections and promotion.",
+      "lesson": "Develop a one-stop proposal covering venues and suppliers before selection.",
+      "image": "tokyo",
+      "refs": [
+        "40",
+        "51",
+        "54"
+      ]
+    },
+    {
+      "city": "Dubai",
+      "region": "MIDDLE EAST",
+      "metric": "504 of 747 bids",
+      "metricType": "Future event bids won / submitted in 2025",
+      "summary": "Dubai DET reported 504 of 747 bids won in 2025 for future events through 2029, not meetings held in 2025.",
+      "lesson": "Track qualified prospects, submissions, wins, actual delivery and outcomes separately.",
+      "image": "dubai",
+      "refs": [
+        "50",
+        "53"
+      ]
+    },
+    {
+      "city": "Busan",
+      "region": "KOREA",
+      "metric": "ICCA world rank 49 · 50 meetings",
+      "metricType": "2025 association meetings held",
+      "summary": "Busan City reported world rank 49 and Asia rank 12. The count of 50 was reported by Edaily and Haps Korea, citing ICCA. UIA world rank 22 is a separate measure.",
+      "lesson": "Maintain consistent definitions for bids, wins and delivery; track stays and follow-up business.",
+      "image": "bexco-wide",
+      "refs": [
+        "39",
+        "60",
+        "61",
+        "43",
+        "44"
+      ]
+    }
+  ],
+  "rights": {
+    "bridge": {
+      "key": "bridge",
+      "title": "Gwangan Bridge",
+      "credit": "Bridget Coila · 2011 · CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gwangan_Bridge_at_Night.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "night": {
+      "key": "night",
+      "title": "Gwangan Bridge from Nam-gu",
+      "credit": "jd_09 · 2014 · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Night_in_Nam_District%2C_with_Gwangan_Bridge.png",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "bexco": {
+      "key": "bexco",
+      "title": "BEXCO main building",
+      "credit": "National Museum of Korean Contemporary History, Modern History Archive · 2016 · KOGL Type 1",
+      "source": "https://commons.wikimedia.org/wiki/File:%EB%B6%80%EC%82%B0_%EB%B2%A1%EC%8A%A4%EC%BD%94_%EB%B3%B8%EA%B4%80.jpg",
+      "license": "https://www.kogl.or.kr/info/licenseType1.do",
+      "modified": "resized and cropped for layout only"
+    },
+    "gamcheon": {
+      "key": "gamcheon",
+      "title": "Gamcheon Culture Village",
+      "credit": "Bernard Gagnon · 2022 · CC0 1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gamcheon_Culture_Village.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "haeundae": {
+      "key": "haeundae",
+      "title": "Haeundae Beach",
+      "credit": "Busan Metropolitan City · 2024 registered · KOGL Type 1",
+      "source": "https://commons.wikimedia.org/wiki/File:Busan_City_Haeundae_Beach.jpg",
+      "license": "https://www.kogl.or.kr/info/licenseType1.do",
+      "modified": "resized and cropped for layout only"
+    },
+    "northport-waterfront-2026": {
+      "key": "northport-waterfront-2026",
+      "title": "Busan North Port Waterfront Park",
+      "credit": "hikangs 4K · 2026.09.30 · CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2026_%EB%B6%81%ED%95%AD%EC%B9%9C%EC%88%98%EA%B3%B5%EC%9B%90_3.png",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "modified": "resized / cropped for layout only"
+    },
+    "marine": {
+      "key": "marine",
+      "title": "Gwangan Bridge from Marine City",
+      "credit": "Jeena Paradies · 2022 · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gwangan_Bridge_seen_Marine_City_at_Night_01.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "jagalchi": {
+      "key": "jagalchi",
+      "title": "Inside Jagalchi Market",
+      "credit": "Mosbatho · 2019 · CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jagalchi_Market_Busan_Cooperative_Fish_Market%2C_2019.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "centum": {
+      "key": "centum",
+      "title": "Centum City and Busan Cinema Center from the Suyeong River",
+      "credit": "399scout · 2017 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Busan_Centum_City_Night.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "skyline": {
+      "key": "skyline",
+      "title": "Haeundae from Igidae",
+      "credit": "amanderson2 · 2014 · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Haeundae_from_Igidae.png",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "bexco-wide": {
+      "key": "bexco-wide",
+      "title": "BEXCO exterior",
+      "credit": "Busan Metropolitan City · 2013 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bexco.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "biff-press-2026": {
+      "key": "biff-press-2026",
+      "title": "31st Busan International Film Festival press conference",
+      "credit": "Arielaortizb · 2026.10.07 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:First_Taste_of_Loneliness_Press_Conference_at_31st_Busan_International_Film_Festival_2.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized / cropped for layout only"
+    },
+    "bexco-iau": {
+      "key": "bexco-iau",
+      "title": "BEXCO convention campus",
+      "credit": "BEXCO / IAU · 2022 published · CC BY 4.0",
+      "source": "https://www.iau.org/public/images/detail/iau2207a",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "modified": "resized / cropped for layout only"
+    },
+    "market": {
+      "key": "market",
+      "title": "Inside Gukje Market",
+      "credit": "Vano111ru · 2025 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%9C%8B%E9%9A%9B%E5%B8%82%E5%A0%B4.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "nampochristmas": {
+      "key": "nampochristmas",
+      "title": "Winter lights in Nampo-dong",
+      "credit": "Ken Eckert · 2011 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nampo-Dong_Christmas_Lights_in_Busan.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "panstar": {
+      "key": "panstar",
+      "title": "PanStar Dream passenger ship at Busan Port",
+      "credit": "Ffggss · 2020 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Panstar_cruise%EF%BC%88%E3%83%91%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%BA%EF%BC%89.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "gunam": {
+      "key": "gunam",
+      "title": "Gunam-ro, Haeundae, at night",
+      "credit": "Pranay chakraborty 2004 · 2025 · CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Crowds_at_the_crosswalk_on_Gunam-ro_Culture_Square%2C_Haeundae%2C_at_twilight.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "suntecvenue": {
+      "key": "suntecvenue",
+      "title": "Suntec Singapore Convention & Exhibition Centre",
+      "credit": "Exec8 · 2023 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Suntec_Convention_Centre%2C_Singapore.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "coexcafe": {
+      "key": "coexcafe",
+      "title": "Cafe Show at COEX Seoul",
+      "credit": "kallerna · 2022 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:COEX_cafe_show_2022.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "auditorium": {
+      "key": "auditorium",
+      "title": "BEXCO Auditorium exterior",
+      "credit": "Chris Yunker · 2013 · CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:BEXCO_Auditorium.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "bosu": {
+      "key": "bosu",
+      "title": "Bosu-dong Book Street",
+      "credit": "Mobius6 · 2020 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bosu-dong_Bookstore_Alley_20200523_015.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "beachtrain": {
+      "key": "beachtrain",
+      "title": "Haeundae Blueline Park Sky Capsule",
+      "credit": "VN.NguyenDucDuy · 2026 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sky_Capsule_train_at_Haeundae_Blueline_Park%2C_Busan.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "huinnyeoul": {
+      "key": "huinnyeoul",
+      "title": "Huinnyeoul Culture Village coastal path",
+      "credit": "Choi2451 · 2019 · CC0 1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Huinnyeoul_culture_village%2C_Busan_on_October_25th%2C_2019.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "dadaepo": {
+      "key": "dadaepo",
+      "title": "Dadaepo Beach",
+      "credit": "Heather Carreiro · 2021 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Daedapo_Beach.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "sunset": {
+      "key": "sunset",
+      "title": "Gwangan Bridge at sunset",
+      "credit": "Horizonjumpers · 2025 · CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gwangalli_bridge_at_sunset.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "market2024": {
+      "key": "market2024",
+      "title": "Bag shop in Gukje Market",
+      "credit": "Ka23 13 · 2024 · CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gukje_Market_20241221_125352.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "seomyeon": {
+      "key": "seomyeon",
+      "title": "Seomyeon intersection",
+      "credit": "가매인 · 2025 · CC0 1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%EB%B6%80%EC%82%B0_%EC%84%9C%EB%A9%B4_%EA%B5%90%EC%B0%A8%EB%A1%9C.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "biff": {
+      "key": "biff",
+      "title": "BIFF Square",
+      "credit": "Christophe95 · 2018 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:BIFF_Square_in_Busan.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "tokyo": {
+      "key": "tokyo",
+      "title": "Tokyo Big Sight",
+      "credit": "先従隗始 · 2022 · CC0 1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Big_Sight_20221216.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "dubai": {
+      "key": "dubai",
+      "title": "Dubai World Trade Centre interior",
+      "credit": "Hawkeye7 · 2023 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dubai_World_Trade_Centre_interior.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and cropped for layout only"
+    }
+  },
+  "coverage": {
+    "visitor": "July–October cumulative periods, 2026 · Busan City",
+    "market": "January–October 2026 source-market totals · Busan tourism statistics"
+  },
+  "comparisons": {
+    "icca": [
+      {
+        "city": "Singapore",
+        "rank": 5,
+        "meetings": 156,
+        "refs": [
+          "40"
+        ]
+      },
+      {
+        "city": "Seoul",
+        "rank": 9,
+        "meetings": 121,
+        "refs": [
+          "40"
+        ]
+      },
+      {
+        "city": "Tokyo",
+        "rank": 10,
+        "meetings": 119,
+        "refs": [
+          "40"
+        ]
+      },
+      {
+        "city": "Busan",
+        "rank": 49,
+        "meetings": 50,
+        "refs": [
+          "39",
+          "60",
+          "61"
+        ]
+      }
+    ],
+    "dubai": {
+      "won": 504,
+      "submitted": 747,
+      "rate": 67.5,
+      "refs": [
+        "50",
+        "53"
+      ]
+    },
+    "uia": {
+      "rank": 22,
+      "asiaRank": 7,
+      "refs": [
+        "39"
+      ]
+    }
+  }
+}

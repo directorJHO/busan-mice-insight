@@ -1,0 +1,10 @@
+/* Print-to-digital translation: restrained kinetic typography, native focus and motion preference. */
+@keyframes titleArrive{from{opacity:0;transform:translateY(17px)}to{opacity:1;transform:translateY(0)}}
+@keyframes coverArrive{from{opacity:0;transform:translateX(12px)}to{opacity:1;transform:translateX(0)}}
+@media(prefers-reduced-motion:no-preference){
+.opening h1{animation:titleArrive .48s cubic-bezier(.16,1,.3,1) both}.opening h2{animation:titleArrive .52s .1s cubic-bezier(.16,1,.3,1) both}
+.cover-display{animation:coverArrive .55s .06s cubic-bezier(.16,1,.3,1) both;overflow:hidden}
+.cover-display img{transition:transform .38s cubic-bezier(.16,1,.3,1)}.cover-display:hover img,.cover-display:focus-visible img{transform:scale(1.018)}
+.story-list img{transition:transform .25s ease}.story-list a:hover img{transform:translateY(-3px)}
+}
+.section-head{background-color:#c6aff6;background-image:linear-gradient(90deg,transparent 95%,#a48ad62b 95%),linear-gradient(0deg,transparent 95%,#a48ad62b 95%);background-size:20px 20px}

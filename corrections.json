@@ -1,0 +1,187 @@
+{
+  "asOf": "2026-12-31",
+  "records": [
+    {
+      "id": "2026-12-C01",
+      "date": "2026-12-31",
+      "type": "정정",
+      "issue": "2026-12",
+      "title": "국제회의 비교표 단위 통일",
+      "before": "부산 행의 개최 건수 칸에 ‘세계 순위’가 반복되어 다른 도시의 건수와 비교가 불가능했다.",
+      "after": "2025 ICCA 세계 순위와 개최 건수를 별도 열로 분리하고 부산 49위·50건으로 동일 기준을 적용했다. UIA 및 두바이 미래 유치 실적은 별도 지표로 분리했다.",
+      "basis": [
+        "39",
+        "40",
+        "60",
+        "61"
+      ],
+      "page": 12,
+      "href": "issue-2026-12-read-benchmark.html",
+      "version": "V15 이후 반영",
+      "sourceLinks": [
+        {
+          "label": "부산시 7.2 국제회의 순위",
+          "url": "https://www.busan.go.kr/eng/bsnews01/1738228"
+        },
+        {
+          "label": "빈 컨벤션뷰로 2025 순위",
+          "url": "https://meeting.vienna.info/en/current/news-en/congress-ranking-2025-1st-place-at-uia-and-4th-place-at-icca-1130460"
+        },
+        {
+          "label": "이데일리 ICCA 부산 50건",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01843366645450888"
+        },
+        {
+          "label": "Haps Korea ICCA 부산 50건",
+          "url": "https://www.hapskorea.com/busan-breaks-into-global-top-50-for-international-meetings/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-C02",
+      "date": "2026-12-31",
+      "type": "검증 보류",
+      "issue": "2026-12",
+      "title": "외국인 카드 소비액 비교 제외",
+      "before": "공개 통계·보도자료·예산심사 자료의 금액이 일치하지 않았다.",
+      "after": "집계 범위와 시점 차이가 해소되기 전에는 해당 수치 및 파생 그래프를 싣지 않는다.",
+      "basis": [
+        "29",
+        "55"
+      ],
+      "page": 25,
+      "href": "issue-2026-12-ko-article.html#data-desk",
+      "version": "V15 이후 반영",
+      "sourceLinks": [
+        {
+          "label": "부산시 공식 관광 통계 포털",
+          "url": "https://www.busan.go.kr/depart/busan-tour"
+        },
+        {
+          "label": "부산광역시 관광통계 · 2026년 10월",
+          "url": "https://www.busan.go.kr/depart/busan-tour"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-C03",
+      "date": "2026-12-31",
+      "type": "정정",
+      "issue": "2026-12",
+      "title": "연간 크루즈 실적 및 증가율 제외",
+      "before": "연간 입항 비교 자료들의 집계 범위와 공표 수치 간 차이가 있었다.",
+      "after": "연간 기항 비교·증가율을 제외하고 BPA 9월 28일 직접 발표 오버나잇 8항차·5,901명·1,470명(24.9%)만 기재했다.",
+      "basis": [
+        "23",
+        "24"
+      ],
+      "page": 17,
+      "href": "issue-2026-12-read-cruise.html",
+      "version": "V16 반영",
+      "sourceLinks": [
+        {
+          "label": "부산항만공사 오버나잇 크루즈",
+          "url": "https://busanpa.com/board/view.bpa?boardId=BBS_0000031&dataSid=36872&menuCd=DOM_000000105002001000"
+        },
+        {
+          "label": "뉴스1 12.26 BPA 성과 인용",
+          "url": "https://www.news1.kr/local/busan-gyeongnam/6399018"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-C04",
+      "date": "2026-12-31",
+      "type": "정정",
+      "issue": "2026-12",
+      "title": "관광수용태세 예산 항목명 정밀화",
+      "before": "최초 편성 세부사업의 표현이 심사 원문과 세밀하게 일치하지 않았다.",
+      "after": "편의시설 개선 40억·관광경제활력지구 60억·지역특화 사업 20억으로 구분하고 본회의 감액 40억, 반영액 80억을 별도로 표시했다. 집행실적과 구분한다.",
+      "basis": [
+        "30",
+        "31"
+      ],
+      "page": 16,
+      "href": "issue-2026-12-read-budget.html",
+      "version": "V16 반영",
+      "sourceLinks": [
+        {
+          "label": "시의회 상임위 최초 편성안 심사",
+          "url": "https://council.busan.go.kr/assem/user/assem/minute/preView.busan?command=update&minuteSid=27304"
+        },
+        {
+          "label": "시의회 12.10 본회의 원문",
+          "url": "https://council.busan.go.kr/assem/user/assem/minute/preView.busan?command=update&minuteSid=27326"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-U01",
+      "date": "2026-12-31",
+      "type": "편집 개선",
+      "issue": "2026-12",
+      "title": "기사와 직접 연관된 사진으로 교체",
+      "before": "2018년 모터쇼, 과거 소개 부스, 국제여객터미널 기록사진이 기사와 충분히 연결되지 않았다.",
+      "after": "2026 BIFF 기자회견, 벡스코 전경 및 12월 아동도서전 공식 사진 링크, 2026 북항 친수공원 주변 사진과 공식 사업자료로 교체했다. 정확한 후보 필지 경계 사진은 아니다.",
+      "basis": [
+        "05",
+        "32",
+        "33"
+      ],
+      "page": 20,
+      "href": "issue-2026-12-read-northport.html",
+      "version": "V17 반영",
+      "sourceLinks": [
+        {
+          "label": "부산국제아동도서전 공식",
+          "url": "https://bicbf.or.kr/62/16"
+        },
+        {
+          "label": "문체부 12.31 돔구장 선정 보도자료",
+          "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796206"
+        },
+        {
+          "label": "뉴시스 12.31 부산시 브리핑",
+          "url": "https://www.newsis.com/view/NISX20261231_0003931009"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-U02",
+      "date": "2026-12-31",
+      "type": "편집 개선",
+      "issue": "2026-12",
+      "title": "휴대폰 한글 글꼴 깨짐 개선",
+      "before": "일부 휴대폰 PDF 뷰어에서 한글 글꼴 표시 문제가 제보됐다.",
+      "after": "글꼴에 의존하지 않는 36쪽 모바일용 이미지 PDF를 별도 제공하고 확대 없이 읽을 수 있는 12개 기사형 모바일 페이지를 추가했다.",
+      "basis": [],
+      "page": null,
+      "href": "mobile.html",
+      "version": "모바일판 반영",
+      "sourceLinks": []
+    },
+    {
+      "id": "2026-12-C05",
+      "date": "2026-12-31",
+      "type": "정정",
+      "issue": "2026-12",
+      "title": "한·영 사진 출처 링크 누락 및 오연결 교정",
+      "before": "35쪽 사진 원본 제목 링크 일부가 누락됐거나 다른 사진 원본에 연결됐으며, 영문 36쪽 일부 이용조건 링크가 겹쳐 있었다.",
+      "after": "한·영 35~36쪽 30종 사진의 원본·이용조건 링크 60개씩을 재정비했다. 72쪽 지면 모양과 본문은 동일하며 옛 교정판도 보존했다.",
+      "basis": [],
+      "page": 35,
+      "href": "issue-2026-12-ko.html#page=35",
+      "version": "FINAL PROOF 반영",
+      "sourceLinks": [
+        {
+          "label": "한글 최종 교정본",
+          "url": "BUSAN_MICE_INSIGHT_2026_12_KO_PUBLIC.pdf"
+        },
+        {
+          "label": "영문 최종 교정본",
+          "url": "BUSAN_MICE_INSIGHT_2026_12_EN_PUBLIC.pdf"
+        }
+      ]
+    }
+  ]
+}

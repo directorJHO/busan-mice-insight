@@ -1,0 +1,403 @@
+{
+  "issues": [
+    {
+      "id": "2026-12",
+      "year": 2026,
+      "month": 12,
+      "volume": 1,
+      "title": "도시가 목적지가 되다",
+      "status": "무료 공개",
+      "koPages": 36,
+      "enPages": 36,
+      "briefPages": 2,
+      "pdf": "BUSAN_MICE_INSIGHT_2026_12_KO_PUBLIC.pdf",
+      "englishPdf": "BUSAN_MICE_INSIGHT_2026_12_EN_PUBLIC.pdf",
+      "brief": "BUSAN_MICE_INSIGHT_2026_12_EXECUTIVE_BRIEF_PUBLIC_EN.pdf",
+      "reader": "issue-2026-12-ko.html",
+      "englishReader": "issue-2026-12-en.html",
+      "cover": "editorial-v17-pages/page-01.webp",
+      "articles": [
+        {
+          "title": "444만 명 이후, 부산은 무엇을 봐야 할까",
+          "tag": "관광 데이터",
+          "href": "issue-2026-12-read-tourism.html"
+        },
+        {
+          "title": "중국·대만, 두 시장이 만든 183만 명",
+          "tag": "관광 데이터",
+          "href": "issue-2026-12-read-markets.html"
+        },
+        {
+          "title": "국제회의 경쟁력, 같은 기준에서 비교하다",
+          "tag": "글로벌 MICE",
+          "href": "issue-2026-12-read-benchmark.html"
+        },
+        {
+          "title": "국제회의를 유치하는 도시의 네 단계",
+          "tag": "글로벌 MICE",
+          "href": "issue-2026-12-read-bid.html"
+        },
+        {
+          "title": "12월 전시와 국제회의, 네 가지 기록",
+          "tag": "현장 리포트",
+          "href": "issue-2026-12-read-events.html"
+        },
+        {
+          "title": "2027년 참가·모집, 놓치지 말아야 할 일정",
+          "tag": "사업 기회",
+          "href": "issue-2026-12-read-business.html"
+        },
+        {
+          "title": "겨울 축제의 유료 운영 모델",
+          "tag": "관광 사업",
+          "href": "issue-2026-12-read-winter.html"
+        },
+        {
+          "title": "기항에서 체류로, 밤을 쓰는 크루즈",
+          "tag": "관광 데이터",
+          "href": "issue-2026-12-read-cruise.html"
+        },
+        {
+          "title": "관광수용태세 예산, 제안과 반영액의 차이",
+          "tag": "정책 브리핑",
+          "href": "issue-2026-12-read-budget.html"
+        },
+        {
+          "title": "북항 돔 후보지 선정, 다음 관문은 무엇인가",
+          "tag": "정책 브리핑",
+          "href": "issue-2026-12-read-northport.html"
+        },
+        {
+          "title": "2027년 부산 공식 공개 일정",
+          "tag": "사업 기회",
+          "href": "issue-2026-12-read-calendar.html"
+        },
+        {
+          "title": "도쿄는 개최, 두바이는 미래 유치 실적",
+          "tag": "글로벌 MICE",
+          "href": "issue-2026-12-read-dubai.html"
+        }
+      ],
+      "article": "issue-2026-12-ko-article.html",
+      "englishArticle": "issue-2026-12-en-article.html",
+      "indicators": [
+        {
+          "period": "2026.01~07",
+          "visitors": 2927674,
+          "visitorIndex": 146.1,
+          "visitorGrowth": 46.1,
+          "visitorSources": [
+            "49",
+            "36"
+          ]
+        },
+        {
+          "period": "2026.01~08",
+          "visitors": 3434620,
+          "visitorIndex": 145.9,
+          "visitorGrowth": 45.9,
+          "visitorSources": [
+            "34",
+            "37"
+          ]
+        },
+        {
+          "period": "2026.01~09",
+          "visitors": 3934876,
+          "visitorIndex": 147.0,
+          "visitorGrowth": 47.0,
+          "visitorSources": [
+            "35"
+          ]
+        },
+        {
+          "period": "2026.01~10",
+          "visitors": 4441778,
+          "visitorIndex": 147.1,
+          "visitorGrowth": 47.1,
+          "visitorSources": [
+            "01",
+            "02",
+            "03",
+            "29"
+          ]
+        }
+      ],
+      "policyHistory": [
+        {
+          "date": "2026-12-10",
+          "title": "관광수용태세 개선사업 예산 반영",
+          "detail": "최초 120억원 → 80억원 반영. 40억원 감액, 집행은 별도 확인.",
+          "href": "issue-2026-12-read-budget.html",
+          "refs": [
+            "30",
+            "31"
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "title": "부산 관광 비전 2030 발표",
+          "detail": "숙박 현대화 민간투자 2,000억원 목표. 실제 투자 실적 아님.",
+          "href": "issue-2026-12-ko-article.html#data-desk-2",
+          "refs": [
+            "16",
+            "17"
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "title": "북항 돔 후보지 선정",
+          "detail": "후보지 발표. 착공·재원 확정 아님.",
+          "href": "issue-2026-12-read-northport.html",
+          "refs": [
+            "32",
+            "33"
+          ]
+        }
+      ],
+      "sources": {
+        "01": {
+          "label": "부산시 12.4 관광 동향",
+          "url": "https://www.busan.go.kr/nbtnewsBU/1766189"
+        },
+        "02": {
+          "label": "KOTRA 12.7 부산 투자환경 뉴스",
+          "url": "https://ombudsman.kotra.or.kr/bsn-kr/bbs/i-1128/detail.do?ntt_sn=491813"
+        },
+        "03": {
+          "label": "헤럴드경제 12.4 발표 인용",
+          "url": "https://mbiz.heraldcorp.com/article/10959136"
+        },
+        "04": {
+          "label": "소싱박람회 주최 안내",
+          "url": "https://smesbo.kr/file/SSF2026_Exhibitors_Manualv2.pdf#page=3"
+        },
+        "05": {
+          "label": "부산국제아동도서전 공식",
+          "url": "https://bicbf.or.kr/62/16"
+        },
+        "06": {
+          "label": "독서신문 도서전 개최 후 보도",
+          "url": "https://www.readingnews.kr/news/articleView.html?idxno=21843"
+        },
+        "07": {
+          "label": "외교부 북극협력주간",
+          "url": "https://www.mofa.go.kr/www/brd/m_4080/view.do?page=1&pitem=102026&seq=377862"
+        },
+        "08": {
+          "label": "부산관광마이스진흥회 MICE 페스티벌",
+          "url": "https://www.btma.or.kr/default/news/news01.php?com_board_basic=read_form&com_board_id=1&com_board_idx=134&sub=01"
+        },
+        "09": {
+          "label": "연합뉴스 MICE 페스티벌 개최 보도",
+          "url": "https://www.yna.co.kr/view/AKR20261215104800051"
+        },
+        "10": {
+          "label": "핸드메이드페어 공식 전시개요",
+          "url": "https://handmadefair.co.kr/about_the_exhibition"
+        },
+        "11": {
+          "label": "핸드메이드페어 폐막 공지",
+          "url": "https://handmadefair.co.kr/article/2026_busan_handmade_fair_winter_secretariat_closure_notice?list=%2F"
+        },
+        "12": {
+          "label": "부산 국제주류&와인박람회 공식",
+          "url": "https://busan.siwse.com/page/11"
+        },
+        "13": {
+          "label": "뉴시스 12.30 크리스마스 빌리지 성과",
+          "url": "https://www.newsis.com/view/NISX20261230_0003929515"
+        },
+        "14": {
+          "label": "국제신문 크리스마스 빌리지 성과·혼잡",
+          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0500&key=20261230.22013009754"
+        },
+        "15": {
+          "label": "Visit Busan 공식 행사 일정",
+          "url": "https://www.visitbusan.net/schedule/list.do?boardId=BBS_0000009"
+        },
+        "16": {
+          "label": "부산시 2030 관광비전",
+          "url": "https://www.busan.go.kr/nbtnewsBU/1767548"
+        },
+        "17": {
+          "label": "부산시 12.14 행사 기록",
+          "url": "https://www.busan.go.kr/mayor/photo/1767688"
+        },
+        "18": {
+          "label": "부산시의회 예결위 회의록",
+          "url": "https://council.busan.go.kr/assem/user/assem/minute/printReview.busan?minuteSid=27327"
+        },
+        "19": {
+          "label": "연합뉴스 12.10 예산 의결",
+          "url": "https://www.yna.co.kr/view/AKR20261210098400051"
+        },
+        "20": {
+          "label": "부산시 G20 범시민추진위 출범",
+          "url": "https://www.busan.go.kr/nbtnewsBU/1768142"
+        },
+        "21": {
+          "label": "부산시 12.18 출범 행사 기록",
+          "url": "https://www.busan.go.kr/mayor/photo/1768226"
+        },
+        "22": {
+          "label": "부산시 G20 행정 TF 회의",
+          "url": "https://www.busan.go.kr/nbtnewsBU/1766190"
+        },
+        "23": {
+          "label": "부산항만공사 오버나잇 크루즈",
+          "url": "https://busanpa.com/board/view.bpa?boardId=BBS_0000031&dataSid=36872&menuCd=DOM_000000105002001000"
+        },
+        "24": {
+          "label": "뉴스1 12.26 BPA 성과 인용",
+          "url": "https://www.news1.kr/local/busan-gyeongnam/6399018"
+        },
+        "25": {
+          "label": "Visit Busan 북극곰축제",
+          "url": "https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6534&menuCd=DOM_000000204012000000"
+        },
+        "26": {
+          "label": "DSK 2027 공식",
+          "url": "https://eng.droneshowkorea.com/"
+        },
+        "27": {
+          "label": "BUTECH 2027 공식",
+          "url": "https://butech.or.kr/introduce/01.php"
+        },
+        "28": {
+          "label": "KORMARINE 2027 공식",
+          "url": "https://www.kormarine.com/ko-kr/about/show-info.html"
+        },
+        "29": {
+          "label": "부산시 공식 관광 통계 포털",
+          "url": "https://www.busan.go.kr/depart/busan-tour"
+        },
+        "30": {
+          "label": "시의회 상임위 최초 편성안 심사",
+          "url": "https://council.busan.go.kr/assem/user/assem/minute/preView.busan?command=update&minuteSid=27304"
+        },
+        "31": {
+          "label": "시의회 12.10 본회의 원문",
+          "url": "https://council.busan.go.kr/assem/user/assem/minute/preView.busan?command=update&minuteSid=27326"
+        },
+        "32": {
+          "label": "문체부 12.31 돔구장 선정 보도자료",
+          "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796206"
+        },
+        "33": {
+          "label": "뉴시스 12.31 부산시 브리핑",
+          "url": "https://www.newsis.com/view/NISX20261231_0003931009"
+        },
+        "34": {
+          "label": "부산시 10월 발표 · 1~8월",
+          "url": "https://www.busan.go.kr/nbtnewsBU/1758400"
+        },
+        "35": {
+          "label": "부산시 11.6 발표 · 1~9월",
+          "url": "https://www.busan.go.kr/nbtnewsBU/1762631"
+        },
+        "36": {
+          "label": "부산시보 7월 누적 관광",
+          "url": "https://www.busan.go.kr/news/totalnews01/view?dataNo=73349"
+        },
+        "37": {
+          "label": "연합뉴스 10.8 발표 인용",
+          "url": "https://www.yna.co.kr/view/AKR20261008020700051"
+        },
+        "38": {
+          "label": "ICCA GlobeWatch 2025 개요",
+          "url": "https://www.iccaworld.org/resources/public-abstract-released-for-globewatch-country-and-city-rankings-2025/"
+        },
+        "39": {
+          "label": "부산시 7.2 국제회의 순위",
+          "url": "https://www.busan.go.kr/eng/bsnews01/1738228"
+        },
+        "40": {
+          "label": "빈 컨벤션뷰로 2025 순위",
+          "url": "https://meeting.vienna.info/en/current/news-en/congress-ranking-2025-1st-place-at-uia-and-4th-place-at-icca-1130460"
+        },
+        "41": {
+          "label": "싱가포르 MICE 지원 가이드",
+          "url": "https://www.visitsingapore.com/content/dam/mice/resources/useful-guides/MICE-Assistance-Schemes-Infographic-2024.pdf"
+        },
+        "42": {
+          "label": "서울컨벤션뷰로 PLUS SEOUL",
+          "url": "https://www.miceseoul.com/kor/main/contents.do?menuNo=800058"
+        },
+        "43": {
+          "label": "부산관광공사 2026 국제회의 지원",
+          "url": "https://www.busanmice.or.kr/portal/sprtBiz/info/view.do?idx=946&mid=0208000000"
+        },
+        "44": {
+          "label": "부산관광공사 Busan Support+",
+          "url": "https://www.busanmice.or.kr/portal/contents.do?mid=0213000000"
+        },
+        "45": {
+          "label": "BUTECH 참가안내·마감",
+          "url": "https://butech.or.kr/apply/01.php"
+        },
+        "46": {
+          "label": "북앤콘텐츠페어 12.2 참가 공지",
+          "url": "https://bookncon.co.kr/article/FZP4X2ET?list=/notice"
+        },
+        "47": {
+          "label": "코리아넷 12.28 관광 777번",
+          "url": "https://www.korean-culture.org/koreanet/view.do?cateCode=&page=1&pageSize=10&photoPageSize=6&searchCondition=1&searchText=&searchType=null&seq=1056468&totalCount=0"
+        },
+        "48": {
+          "label": "부산시 12.4 다대 해양레저 공모",
+          "url": "https://www.busan.go.kr/nbtnewsBU/1766188"
+        },
+        "49": {
+          "label": "부산시 9.4 발표 · 1~7월",
+          "url": "https://www.busan.go.kr/nbtnewsBU/1752737"
+        },
+        "50": {
+          "label": "두바이 DET 2025 관광·유치 실적",
+          "url": "https://www.dubaidet.gov.ae/en/newsroom/press-releases/dubais-tourism-industry-achieves-third-successive-record-breaking-year"
+        },
+        "51": {
+          "label": "TCVB 국제회의 지원 안내",
+          "url": "https://businesseventstokyo.org/plan_your_event/conferences/"
+        },
+        "53": {
+          "label": "두바이 정부 2026 IMEX 발표",
+          "url": "https://www.mediaoffice.ae/en/news/2026/may/21-05/dubai-business-events"
+        },
+        "54": {
+          "label": "TCVB 사업 지원 체계",
+          "url": "https://www.tcvb.or.jp/en/project/convention/"
+        },
+        "55": {
+          "label": "부산광역시 관광통계 · 2026년 10월",
+          "url": "https://www.busan.go.kr/depart/busan-tour"
+        },
+        "56": {
+          "label": "크리스마스 빌리지 공식 티켓 안내",
+          "url": "https://m.ticket.yes24.com/Notice/18701?order=1"
+        },
+        "57": {
+          "label": "크리스마스 빌리지 공식 행사 페이지",
+          "url": "https://www.marketchango.com/CHRISTMAS_VILLAGE_BUSAN_2026"
+        },
+        "58": {
+          "label": "부산시 공식 G20 출범식 영상",
+          "url": "https://www.busan.go.kr/mayor/video/1768217"
+        },
+        "59": {
+          "label": "한국관광공사 크리스마스 빌리지 행사 안내",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=217216"
+        },
+        "60": {
+          "label": "이데일리 ICCA 부산 50건",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01843366645450888"
+        },
+        "61": {
+          "label": "Haps Korea ICCA 부산 50건",
+          "url": "https://www.hapskorea.com/busan-breaks-into-global-top-50-for-international-meetings/"
+        }
+      },
+      "correctionVersion": "최종 교정"
+    }
+  ]
+}

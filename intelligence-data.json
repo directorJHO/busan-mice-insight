@@ -1,0 +1,727 @@
+{
+  "asOf": "2026-12-31",
+  "title": "BUSAN MICE INSIGHT / DATA DESK",
+  "sources": {
+    "01": {
+      "label": "부산시 12.4 관광 동향",
+      "url": "https://www.busan.go.kr/nbtnewsBU/1766189"
+    },
+    "02": {
+      "label": "KOTRA 12.7 부산 투자환경 뉴스",
+      "url": "https://ombudsman.kotra.or.kr/bsn-kr/bbs/i-1128/detail.do?ntt_sn=491813"
+    },
+    "03": {
+      "label": "헤럴드경제 12.4 발표 인용",
+      "url": "https://mbiz.heraldcorp.com/article/10959136"
+    },
+    "04": {
+      "label": "소싱박람회 주최 안내",
+      "url": "https://smesbo.kr/file/SSF2026_Exhibitors_Manualv2.pdf#page=3"
+    },
+    "05": {
+      "label": "부산국제아동도서전 공식",
+      "url": "https://bicbf.or.kr/62/16"
+    },
+    "06": {
+      "label": "독서신문 도서전 개최 후 보도",
+      "url": "https://www.readingnews.kr/news/articleView.html?idxno=21843"
+    },
+    "07": {
+      "label": "외교부 북극협력주간",
+      "url": "https://www.mofa.go.kr/www/brd/m_4080/view.do?page=1&pitem=102026&seq=377862"
+    },
+    "08": {
+      "label": "부산관광마이스진흥회 MICE 페스티벌",
+      "url": "https://www.btma.or.kr/default/news/news01.php?com_board_basic=read_form&com_board_id=1&com_board_idx=134&sub=01"
+    },
+    "09": {
+      "label": "연합뉴스 MICE 페스티벌 개최 보도",
+      "url": "https://www.yna.co.kr/view/AKR20261215104800051"
+    },
+    "10": {
+      "label": "핸드메이드페어 공식 전시개요",
+      "url": "https://handmadefair.co.kr/about_the_exhibition"
+    },
+    "11": {
+      "label": "핸드메이드페어 폐막 공지",
+      "url": "https://handmadefair.co.kr/article/2026_busan_handmade_fair_winter_secretariat_closure_notice?list=%2F"
+    },
+    "12": {
+      "label": "부산 국제주류&와인박람회 공식",
+      "url": "https://busan.siwse.com/page/11"
+    },
+    "13": {
+      "label": "뉴시스 12.30 크리스마스 빌리지 성과",
+      "url": "https://www.newsis.com/view/NISX20261230_0003929515"
+    },
+    "14": {
+      "label": "국제신문 크리스마스 빌리지 성과·혼잡",
+      "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0500&key=20261230.22013009754"
+    },
+    "15": {
+      "label": "Visit Busan 공식 행사 일정",
+      "url": "https://www.visitbusan.net/schedule/list.do?boardId=BBS_0000009"
+    },
+    "16": {
+      "label": "부산시 2030 관광비전",
+      "url": "https://www.busan.go.kr/nbtnewsBU/1767548"
+    },
+    "17": {
+      "label": "부산시 12.14 행사 기록",
+      "url": "https://www.busan.go.kr/mayor/photo/1767688"
+    },
+    "18": {
+      "label": "부산시의회 예결위 회의록",
+      "url": "https://council.busan.go.kr/assem/user/assem/minute/printReview.busan?minuteSid=27327"
+    },
+    "19": {
+      "label": "연합뉴스 12.10 예산 의결",
+      "url": "https://www.yna.co.kr/view/AKR20261210098400051"
+    },
+    "20": {
+      "label": "부산시 G20 범시민추진위 출범",
+      "url": "https://www.busan.go.kr/nbtnewsBU/1768142"
+    },
+    "21": {
+      "label": "부산시 12.18 출범 행사 기록",
+      "url": "https://www.busan.go.kr/mayor/photo/1768226"
+    },
+    "22": {
+      "label": "부산시 G20 행정 TF 회의",
+      "url": "https://www.busan.go.kr/nbtnewsBU/1766190"
+    },
+    "23": {
+      "label": "부산항만공사 오버나잇 크루즈",
+      "url": "https://busanpa.com/board/view.bpa?boardId=BBS_0000031&dataSid=36872&menuCd=DOM_000000105002001000"
+    },
+    "24": {
+      "label": "뉴스1 12.26 BPA 성과 인용",
+      "url": "https://www.news1.kr/local/busan-gyeongnam/6399018"
+    },
+    "25": {
+      "label": "Visit Busan 북극곰축제",
+      "url": "https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6534&menuCd=DOM_000000204012000000"
+    },
+    "26": {
+      "label": "DSK 2027 공식",
+      "url": "https://eng.droneshowkorea.com/"
+    },
+    "27": {
+      "label": "BUTECH 2027 공식",
+      "url": "https://butech.or.kr/introduce/01.php"
+    },
+    "28": {
+      "label": "KORMARINE 2027 공식",
+      "url": "https://www.kormarine.com/ko-kr/about/show-info.html"
+    },
+    "29": {
+      "label": "부산시 공식 관광 통계 포털",
+      "url": "https://www.busan.go.kr/depart/busan-tour"
+    },
+    "30": {
+      "label": "시의회 상임위 최초 편성안 심사",
+      "url": "https://council.busan.go.kr/assem/user/assem/minute/preView.busan?command=update&minuteSid=27304"
+    },
+    "31": {
+      "label": "시의회 12.10 본회의 원문",
+      "url": "https://council.busan.go.kr/assem/user/assem/minute/preView.busan?command=update&minuteSid=27326"
+    },
+    "32": {
+      "label": "문체부 12.31 돔구장 선정 보도자료",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796206"
+    },
+    "33": {
+      "label": "뉴시스 12.31 부산시 브리핑",
+      "url": "https://www.newsis.com/view/NISX20261231_0003931009"
+    },
+    "34": {
+      "label": "부산시 10월 발표 · 1~8월",
+      "url": "https://www.busan.go.kr/nbtnewsBU/1758400"
+    },
+    "35": {
+      "label": "부산시 11.6 발표 · 1~9월",
+      "url": "https://www.busan.go.kr/nbtnewsBU/1762631"
+    },
+    "36": {
+      "label": "부산시보 7월 누적 관광",
+      "url": "https://www.busan.go.kr/news/totalnews01/view?dataNo=73349"
+    },
+    "37": {
+      "label": "연합뉴스 10.8 발표 인용",
+      "url": "https://www.yna.co.kr/view/AKR20261008020700051"
+    },
+    "38": {
+      "label": "ICCA GlobeWatch 2025 개요",
+      "url": "https://www.iccaworld.org/resources/public-abstract-released-for-globewatch-country-and-city-rankings-2025/"
+    },
+    "39": {
+      "label": "부산시 7.2 국제회의 순위",
+      "url": "https://www.busan.go.kr/eng/bsnews01/1738228"
+    },
+    "40": {
+      "label": "빈 컨벤션뷰로 2025 순위",
+      "url": "https://meeting.vienna.info/en/current/news-en/congress-ranking-2025-1st-place-at-uia-and-4th-place-at-icca-1130460"
+    },
+    "41": {
+      "label": "싱가포르 MICE 지원 가이드",
+      "url": "https://www.visitsingapore.com/content/dam/mice/resources/useful-guides/MICE-Assistance-Schemes-Infographic-2024.pdf"
+    },
+    "42": {
+      "label": "서울컨벤션뷰로 PLUS SEOUL",
+      "url": "https://www.miceseoul.com/kor/main/contents.do?menuNo=800058"
+    },
+    "43": {
+      "label": "부산관광공사 2026 국제회의 지원",
+      "url": "https://www.busanmice.or.kr/portal/sprtBiz/info/view.do?idx=946&mid=0208000000"
+    },
+    "44": {
+      "label": "부산관광공사 Busan Support+",
+      "url": "https://www.busanmice.or.kr/portal/contents.do?mid=0213000000"
+    },
+    "45": {
+      "label": "BUTECH 참가안내·마감",
+      "url": "https://butech.or.kr/apply/01.php"
+    },
+    "46": {
+      "label": "북앤콘텐츠페어 12.2 참가 공지",
+      "url": "https://bookncon.co.kr/article/FZP4X2ET?list=/notice"
+    },
+    "47": {
+      "label": "코리아넷 12.28 관광 777번",
+      "url": "https://www.korean-culture.org/koreanet/view.do?cateCode=&page=1&pageSize=10&photoPageSize=6&searchCondition=1&searchText=&searchType=null&seq=1056468&totalCount=0"
+    },
+    "48": {
+      "label": "부산시 12.4 다대 해양레저 공모",
+      "url": "https://www.busan.go.kr/nbtnewsBU/1766188"
+    },
+    "49": {
+      "label": "부산시 9.4 발표 · 1~7월",
+      "url": "https://www.busan.go.kr/nbtnewsBU/1752737"
+    },
+    "50": {
+      "label": "두바이 DET 2025 관광·유치 실적",
+      "url": "https://www.dubaidet.gov.ae/en/newsroom/press-releases/dubais-tourism-industry-achieves-third-successive-record-breaking-year"
+    },
+    "51": {
+      "label": "TCVB 국제회의 지원 안내",
+      "url": "https://businesseventstokyo.org/plan_your_event/conferences/"
+    },
+    "53": {
+      "label": "두바이 정부 2026 IMEX 발표",
+      "url": "https://www.mediaoffice.ae/en/news/2026/may/21-05/dubai-business-events"
+    },
+    "54": {
+      "label": "TCVB 사업 지원 체계",
+      "url": "https://www.tcvb.or.jp/en/project/convention/"
+    },
+    "55": {
+      "label": "부산광역시 관광통계 · 2026년 10월",
+      "url": "https://www.busan.go.kr/depart/busan-tour"
+    },
+    "56": {
+      "label": "크리스마스 빌리지 공식 티켓 안내",
+      "url": "https://m.ticket.yes24.com/Notice/18701?order=1"
+    },
+    "57": {
+      "label": "크리스마스 빌리지 공식 행사 페이지",
+      "url": "https://www.marketchango.com/CHRISTMAS_VILLAGE_BUSAN_2026"
+    },
+    "58": {
+      "label": "부산시 공식 G20 출범식 영상",
+      "url": "https://www.busan.go.kr/mayor/video/1768217"
+    },
+    "59": {
+      "label": "한국관광공사 크리스마스 빌리지 행사 안내",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=217216"
+    },
+    "60": {
+      "label": "이데일리 ICCA 부산 50건",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01843366645450888"
+    },
+    "61": {
+      "label": "Haps Korea ICCA 부산 50건",
+      "url": "https://www.hapskorea.com/busan-breaks-into-global-top-50-for-international-meetings/"
+    }
+  },
+  "monthly": [
+    {
+      "m": 7,
+      "period": "2026.01~07",
+      "visitors": 2927674,
+      "visitorGrowth": 46.1,
+      "monthlyVisitors": 507045,
+      "monthlyMethod": "시보 단월 발표",
+      "visitorSources": [
+        "49",
+        "36"
+      ],
+      "visitorIndex": 146.1,
+      "notice": "부산시 공표 기준 · 시보 단월 발표"
+    },
+    {
+      "m": 8,
+      "period": "2026.01~08",
+      "visitors": 3434620,
+      "visitorGrowth": 45.9,
+      "monthlyVisitors": 506946,
+      "monthlyMethod": "누적 차분",
+      "visitorSources": [
+        "34",
+        "37"
+      ],
+      "visitorIndex": 145.9,
+      "notice": "부산시 공표 기준 · 누적 차분"
+    },
+    {
+      "m": 9,
+      "period": "2026.01~09",
+      "visitors": 3934876,
+      "visitorGrowth": 47.0,
+      "monthlyVisitors": 500256,
+      "monthlyMethod": "누적 차분",
+      "visitorSources": [
+        "35"
+      ],
+      "visitorIndex": 147.0,
+      "notice": "부산시 공표 기준 · 누적 차분"
+    },
+    {
+      "m": 10,
+      "period": "2026.01~10",
+      "visitors": 4441778,
+      "visitorGrowth": 47.1,
+      "monthlyVisitors": 506902,
+      "monthlyMethod": "누적 차분·단월 발표 교차 확인",
+      "visitorSources": [
+        "01",
+        "02",
+        "03",
+        "29"
+      ],
+      "visitorIndex": 147.1,
+      "notice": "부산시 공표 기준 · 누적 차분·단월 발표 교차 확인"
+    }
+  ],
+  "events": [
+    {
+      "title": "부산국제아동도서전",
+      "start": "2026-12-03",
+      "end": "2026-12-06",
+      "category": "전시",
+      "venue": "벡스코 2홀",
+      "status": "사후 보도 확인",
+      "refs": [
+        "05",
+        "06"
+      ]
+    },
+    {
+      "title": "부산 MICE 페스티벌",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "category": "회의",
+      "venue": "벡스코",
+      "status": "사후 보도 확인",
+      "refs": [
+        "08",
+        "09"
+      ]
+    },
+    {
+      "title": "부산 핸드메이드페어 윈터",
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "category": "전시",
+      "venue": "벡스코",
+      "status": "폐막 공지 확인",
+      "refs": [
+        "10",
+        "11"
+      ]
+    },
+    {
+      "title": "2028 G20 부산 범시민추진위원회 출범식",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "category": "회의",
+      "venue": "벡스코",
+      "status": "공식 영상 기록",
+      "refs": [
+        "58"
+      ]
+    },
+    {
+      "title": "해운대 북극곰축제",
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "category": "축제",
+      "venue": "해운대해수욕장",
+      "status": "예정",
+      "refs": [
+        "25"
+      ]
+    },
+    {
+      "title": "DSK 2027",
+      "start": "2027-02-24",
+      "end": "2027-02-26",
+      "category": "전시",
+      "venue": "벡스코",
+      "status": "예정",
+      "refs": [
+        "26"
+      ]
+    },
+    {
+      "title": "BUTECH 2027",
+      "start": "2027-05-18",
+      "end": "2027-05-21",
+      "category": "전시",
+      "venue": "벡스코",
+      "status": "예정 · 참가 안내",
+      "refs": [
+        "27",
+        "45"
+      ]
+    },
+    {
+      "title": "제4회 북앤콘텐츠페어",
+      "start": "2027-08-20",
+      "end": "2027-08-22",
+      "category": "전시",
+      "venue": "벡스코 제2전시장",
+      "status": "예정 · 참가 안내",
+      "refs": [
+        "46"
+      ]
+    },
+    {
+      "title": "KORMARINE 2027",
+      "start": "2027-10-19",
+      "end": "2027-10-22",
+      "category": "전시",
+      "venue": "벡스코",
+      "status": "예정",
+      "refs": [
+        "28"
+      ]
+    }
+  ],
+  "global": [
+    {
+      "city": "싱가포르",
+      "region": "ASIA",
+      "metric": "ICCA 세계 5위 · 156건",
+      "metricType": "2025 국제협회 개최 실적",
+      "summary": "BEiS와 MICE 지원 프로그램은 행사 콘텐츠·전문 서비스·지역 파트너 연계 및 사회적 경험 지원을 안내한다.",
+      "lesson": "행사장 대관에 그치지 않고 지역 공급자·체험 상품을 연결한 제안 패키지를 구축한다.",
+      "image": "suntecvenue",
+      "refs": [
+        "40",
+        "41"
+      ]
+    },
+    {
+      "city": "서울",
+      "region": "KOREA",
+      "metric": "ICCA 세계 9위 · 121건",
+      "metricType": "2025 국제협회 개최 실적",
+      "summary": "PLUS SEOUL은 국제회의 유치, 홍보, 개최 단계별 지원과 제안 컨설팅, 답사, 관광을 결합한다.",
+      "lesson": "유치·홍보·개최를 별도의 전환 지표로 쪼개고 지원 심사와 실적을 연결한다.",
+      "image": "coexcafe",
+      "refs": [
+        "40",
+        "42"
+      ]
+    },
+    {
+      "city": "도쿄",
+      "region": "ASIA",
+      "metric": "ICCA 세계 10위 · 119건",
+      "metricType": "2025 국제협회 개최 실적",
+      "summary": "TCVB는 회의 참가자 수에 따른 조건부 지원, 유니크베뉴 탐색, 실사, PCO·DMC 연결 및 행사 홍보 기능을 제공한다.",
+      "lesson": "지역 유치위원회와 함께 행사 개최지 선정 전부터 후보 장소와 서비스 공급을 원스톱으로 제안한다.",
+      "image": "tokyo",
+      "refs": [
+        "40",
+        "51",
+        "54"
+      ]
+    },
+    {
+      "city": "두바이",
+      "region": "MIDDLE EAST",
+      "metric": "504건 / 747건",
+      "metricType": "2025년에 획득한 미래 행사 유치건 / 제출건",
+      "summary": "DET는 2025년에 제출한 유치 제안 747건 중 504건을 획득했다고 발표했다. 2029년까지 예정된 행사이며 2025 실제 개최 건수가 아니다.",
+      "lesson": "분야별 국제협회 유치 후보를 기록하고 유치제안·선정·개최·결과 단계의 성과를 각각 추적한다.",
+      "image": "dubai",
+      "refs": [
+        "50",
+        "53"
+      ]
+    },
+    {
+      "city": "부산",
+      "region": "KOREA",
+      "metric": "ICCA 세계 49위 · 50건",
+      "metricType": "2025 국제협회 회의 개최 실적",
+      "summary": "2025년 ICCA 세계 49위·아시아 12위(부산시 발표), 국제회의 50건(이데일리·Haps Korea의 ICCA 발표 인용 보도). UIA 세계 22위는 별도 지표다.",
+      "lesson": "국제협회 유치 모수·확정 건수·실제 개최를 동일 정의로 정책 데이터에 축적하고 참가자 체류·후속 거래를 추적한다.",
+      "image": "bexco-wide",
+      "refs": [
+        "39",
+        "60",
+        "61",
+        "43",
+        "44"
+      ]
+    }
+  ],
+  "rights": {
+    "bridge": {
+      "key": "bridge",
+      "title": "광안대교",
+      "credit": "Bridget Coila · 2011 · CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gwangan_Bridge_at_Night.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "night": {
+      "key": "night",
+      "title": "남구에서 바라본 광안대교",
+      "credit": "jd_09 · 2014 · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Night_in_Nam_District%2C_with_Gwangan_Bridge.png",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "bexco": {
+      "key": "bexco",
+      "title": "벡스코 본관",
+      "credit": "대한민국역사박물관 현대사아카이브 · 2016 · 공공누리 1유형",
+      "source": "https://commons.wikimedia.org/wiki/File:%EB%B6%80%EC%82%B0_%EB%B2%A1%EC%8A%A4%EC%BD%94_%EB%B3%B8%EA%B4%80.jpg",
+      "license": "https://www.kogl.or.kr/info/licenseType1.do",
+      "modified": "resized and cropped for layout only"
+    },
+    "gamcheon": {
+      "key": "gamcheon",
+      "title": "감천문화마을",
+      "credit": "Bernard Gagnon · 2022 · CC0 1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gamcheon_Culture_Village.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "haeundae": {
+      "key": "haeundae",
+      "title": "해운대해수욕장",
+      "credit": "부산광역시 · 2024 등록 · 공공누리 1유형",
+      "source": "https://commons.wikimedia.org/wiki/File:Busan_City_Haeundae_Beach.jpg",
+      "license": "https://www.kogl.or.kr/info/licenseType1.do",
+      "modified": "resized and cropped for layout only"
+    },
+    "northport-waterfront-2026": {
+      "key": "northport-waterfront-2026",
+      "title": "부산 북항 친수공원",
+      "credit": "hikangs 4K · 2026.09.30 · CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2026_%EB%B6%81%ED%95%AD%EC%B9%9C%EC%88%98%EA%B3%B5%EC%9B%90_3.png",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "modified": "resized / cropped for layout only"
+    },
+    "marine": {
+      "key": "marine",
+      "title": "마린시티에서 본 광안대교",
+      "credit": "Jeena Paradies · 2022 · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gwangan_Bridge_seen_Marine_City_at_Night_01.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "jagalchi": {
+      "key": "jagalchi",
+      "title": "자갈치시장 내부",
+      "credit": "Mosbatho · 2019 · CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jagalchi_Market_Busan_Cooperative_Fish_Market%2C_2019.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "centum": {
+      "key": "centum",
+      "title": "수영강 너머 센텀시티와 영화의전당",
+      "credit": "399scout · 2017 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Busan_Centum_City_Night.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "skyline": {
+      "key": "skyline",
+      "title": "이기대에서 본 해운대",
+      "credit": "amanderson2 · 2014 · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Haeundae_from_Igidae.png",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "bexco-wide": {
+      "key": "bexco-wide",
+      "title": "벡스코 전경",
+      "credit": "부산광역시 · 2013 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bexco.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "biff-press-2026": {
+      "key": "biff-press-2026",
+      "title": "제31회 부산국제영화제 기자회견",
+      "credit": "Arielaortizb · 2026.10.07 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:First_Taste_of_Loneliness_Press_Conference_at_31st_Busan_International_Film_Festival_2.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized / cropped for layout only"
+    },
+    "bexco-iau": {
+      "key": "bexco-iau",
+      "title": "벡스코 전경",
+      "credit": "BEXCO / IAU · 2022 공개 · CC BY 4.0",
+      "source": "https://www.iau.org/public/images/detail/iau2207a",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "modified": "resized / cropped for layout only"
+    },
+    "market": {
+      "key": "market",
+      "title": "국제시장 내부",
+      "credit": "Vano111ru · 2025 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%9C%8B%E9%9A%9B%E5%B8%82%E5%A0%B4.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "nampochristmas": {
+      "key": "nampochristmas",
+      "title": "남포동 겨울 조명과 거리",
+      "credit": "Ken Eckert · 2011 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nampo-Dong_Christmas_Lights_in_Busan.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "panstar": {
+      "key": "panstar",
+      "title": "부산항 팬스타 드림 여객선",
+      "credit": "Ffggss · 2020 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Panstar_cruise%EF%BC%88%E3%83%91%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%BA%EF%BC%89.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "gunam": {
+      "key": "gunam",
+      "title": "해운대 구남로 저녁 풍경",
+      "credit": "Pranay chakraborty 2004 · 2025 · CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Crowds_at_the_crosswalk_on_Gunam-ro_Culture_Square%2C_Haeundae%2C_at_twilight.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "suntecvenue": {
+      "key": "suntecvenue",
+      "title": "싱가포르 선텍 컨벤션센터",
+      "credit": "Exec8 · 2023 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Suntec_Convention_Centre%2C_Singapore.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "coexcafe": {
+      "key": "coexcafe",
+      "title": "서울 코엑스 카페쇼",
+      "credit": "kallerna · 2022 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:COEX_cafe_show_2022.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "auditorium": {
+      "key": "auditorium",
+      "title": "벡스코 오디토리움 외관",
+      "credit": "Chris Yunker · 2013 · CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:BEXCO_Auditorium.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "bosu": {
+      "key": "bosu",
+      "title": "보수동 책방골목",
+      "credit": "Mobius6 · 2020 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bosu-dong_Bookstore_Alley_20200523_015.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "beachtrain": {
+      "key": "beachtrain",
+      "title": "해운대 블루라인파크 스카이캡슐",
+      "credit": "VN.NguyenDucDuy · 2026 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sky_Capsule_train_at_Haeundae_Blueline_Park%2C_Busan.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "huinnyeoul": {
+      "key": "huinnyeoul",
+      "title": "흰여울문화마을 해안길",
+      "credit": "Choi2451 · 2019 · CC0 1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Huinnyeoul_culture_village%2C_Busan_on_October_25th%2C_2019.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "dadaepo": {
+      "key": "dadaepo",
+      "title": "다대포해수욕장",
+      "credit": "Heather Carreiro · 2021 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Daedapo_Beach.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "sunset": {
+      "key": "sunset",
+      "title": "광안대교 일몰 풍경",
+      "credit": "Horizonjumpers · 2025 · CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gwangalli_bridge_at_sunset.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "market2024": {
+      "key": "market2024",
+      "title": "국제시장 가방점",
+      "credit": "Ka23 13 · 2024 · CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gukje_Market_20241221_125352.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "seomyeon": {
+      "key": "seomyeon",
+      "title": "서면 교차로",
+      "credit": "가매인 · 2025 · CC0 1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%EB%B6%80%EC%82%B0_%EC%84%9C%EB%A9%B4_%EA%B5%90%EC%B0%A8%EB%A1%9C.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "biff": {
+      "key": "biff",
+      "title": "BIFF 광장",
+      "credit": "Christophe95 · 2018 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:BIFF_Square_in_Busan.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "tokyo": {
+      "key": "tokyo",
+      "title": "도쿄 빅사이트",
+      "credit": "先従隗始 · 2022 · CC0 1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Big_Sight_20221216.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modified": "resized and cropped for layout only"
+    },
+    "dubai": {
+      "key": "dubai",
+      "title": "두바이 월드트레이드센터 내부",
+      "credit": "Hawkeye7 · 2023 · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dubai_World_Trade_Centre_interior.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and cropped for layout only"
+    }
+  },
+  "coverage": {
+    "visitor": "2026년 7~10월 누계 · 부산시 발표",
+    "market": "국가별 1~10월 누계 · 부산시 관광통계"
+  }
+}
